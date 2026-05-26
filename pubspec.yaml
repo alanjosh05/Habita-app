@@ -1,0 +1,27 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  circular_profile_avatar: ^2.0.5
+  fl_chart: ^1.1.1
+  flutter:
+    sdk: flutter
+  file_picker: ^8.1.6
+  google_fonts: ^8.0.2
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  sqflite: ^2.4.1
+  table_calendar: ^3.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
